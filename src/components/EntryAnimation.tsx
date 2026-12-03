@@ -3,7 +3,7 @@ import type { Lang } from "@/config/site";
 import { promotionActive } from "@/lib/shop-rules";
 import { canDismissEntry, ENTRY_ANIMATION_MS } from "@/lib/entry-animation";
 import { Button } from "@/components/ui/button";
-import artwork from "@/assets/christmas-intro.png.asset.json";
+import artwork from "@/assets/christmas-intro-60.png.asset.json";
 
 export function OfferModal({ lang, now }: { lang: Lang; now: number | null }) {
   const [open, setOpen] = useState(true);
@@ -66,20 +66,33 @@ export function OfferModal({ lang, now }: { lang: Lang; now: number | null }) {
           if (ready) setOpen(false);
         }}
       >
-        <img
-          ref={imageRef}
-          src={artwork.url}
-          alt="Délices Maison — Christmas — -40% — ON PACKS 40 & 67"
-          width={1024}
-          height={1536}
-          onLoad={() => setLoaded(true)}
-          onError={() => {
-            setReady(true);
-          }}
-          className={loaded ? "entry-artwork entry-artwork-animated" : "entry-artwork"}
-          draggable={false}
-          fetchPriority="high"
-        />
+        <span
+          className={loaded ? "entry-artwork-frame entry-artwork-loaded" : "entry-artwork-frame"}
+        >
+          <img
+            ref={imageRef}
+            src={artwork.url}
+            alt="Délices Maison — Christmas — -40% — ON PACKS 40 & 60"
+            width={1024}
+            height={1536}
+            onLoad={() => setLoaded(true)}
+            onError={() => {
+              setReady(true);
+            }}
+            className="entry-artwork entry-artwork-top"
+            draggable={false}
+            fetchPriority="high"
+          />
+          <img
+            src={artwork.url}
+            alt=""
+            aria-hidden="true"
+            width={1024}
+            height={1536}
+            className="entry-artwork entry-artwork-bottom"
+            draggable={false}
+          />
+        </span>
       </Button>
     </div>
   );

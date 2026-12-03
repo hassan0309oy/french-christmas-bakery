@@ -32,3 +32,4 @@ use the editor.
 - Preserve the imported TanStack shop, language routes and external checkout destinations; only requested presentation changes should alter the source experience.
 - Serve imported media through asset pointers; keep video posters as explicit pointers because CDN URLs have independent asset IDs.
 - The entry overlay uses a loaded-image two-second animation and blocks dismissal until completion; never navigate or activate underlying controls on dismissal.
+- Render the entry artwork as clipped upper and lower layers so the logo stays fixed while the ornament swings from its top attachment; reduced-motion disables both layer animations.
