@@ -1,0 +1,30 @@
+[
+  {
+    "capability": "code",
+    "source": "TanStack Start, pages /, /fr, /en",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "None for the requested presentation changes"
+  },
+  {
+    "capability": "assets",
+    "source": "Recipe covers, ten videos, portraits and Christmas artwork",
+    "outcome": "Original media externalized without changing artwork; images render and recipe video loads without media error",
+    "status": "verified",
+    "next_action": "None for the requested presentation changes"
+  },
+  {
+    "capability": "external providers",
+    "source": "Six existing Beacons checkout links",
+    "outcome": "All six source checkout URLs preserved and tested; no payment transaction performed",
+    "status": "verified",
+    "next_action": "None for the requested presentation changes"
+  },
+  {
+    "capability": "verification",
+    "source": "Entry animation, shop, language switch, reviews and FAQ",
+    "outcome": "Mobile and desktop entry, early-click blocking, background/artwork dismissal, FAQ and language switch verified; 24 tests pass",
+    "status": "verified",
+    "next_action": "None for the requested presentation changes"
+  }
+]

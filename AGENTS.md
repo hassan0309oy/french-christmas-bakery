@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Preserve the imported TanStack shop, language routes and external checkout destinations; only requested presentation changes should alter the source experience.
+- Serve imported media through asset pointers; keep video posters as explicit pointers because CDN URLs have independent asset IDs.
+- The entry overlay uses a loaded-image two-second animation and blocks dismissal until completion; never navigate or activate underlying controls on dismissal.
