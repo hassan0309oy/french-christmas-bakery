@@ -217,7 +217,7 @@ export function Shop({ lang }: { lang: Lang }) {
           width={1408}
           height={768}
           fetchPriority="high"
-          className="h-[28rem] w-full animate-hero-drift object-cover object-center sm:h-[34rem]"
+          className="shop-hero-image h-[28rem] w-full animate-hero-drift object-cover sm:h-[34rem]"
         />
         <div className="pointer-events-none absolute inset-0 bg-hero-fade" />
         {/* Top festive garland trim */}

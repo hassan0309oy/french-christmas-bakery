@@ -352,6 +352,14 @@
 @utility animate-hero-drift {
   animation: hero-drift 18s ease-in-out infinite alternate;
 }
+.shop-hero-image {
+  object-position: 72% center;
+}
+@media (min-width: 768px) {
+  .shop-hero-image {
+    object-position: center;
+  }
+}
 @keyframes soft-pulse {
   50% {
     transform: translateY(-2px) scale(1.015);
