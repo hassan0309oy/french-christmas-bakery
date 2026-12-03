@@ -13,8 +13,17 @@ export function OfferModal({ lang, now }: { lang: Lang; now: number | null }) {
   const imageRef = useRef<HTMLImageElement>(null);
   const visible = open && (now === null || promotionActive(now));
   useEffect(() => {
-    if (imageRef.current?.complete && imageRef.current.naturalWidth > 0) setLoaded(true);
+    const image = imageRef.current;
+    if (!image?.complete) return;
+    if (image.naturalWidth > 0) setLoaded(true);
+    else setOpen(false);
   }, []);
+  useEffect(() => {
+    if (!visible || loaded) return;
+    // A stalled download must never leave the visitor behind a permanent scrim.
+    const timeout = window.setTimeout(() => setOpen(false), 8000);
+    return () => window.clearTimeout(timeout);
+  }, [visible, loaded]);
   useEffect(() => {
     if (!loaded) return;
     const timer = window.setTimeout(
@@ -77,7 +86,7 @@ export function OfferModal({ lang, now }: { lang: Lang; now: number | null }) {
             height={1536}
             onLoad={() => setLoaded(true)}
             onError={() => {
-              setReady(true);
+              setOpen(false);
             }}
             className="entry-artwork entry-artwork-top"
             draggable={false}

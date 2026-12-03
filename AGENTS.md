@@ -33,3 +33,6 @@ use the editor.
 - Serve imported media through asset pointers; keep video posters as explicit pointers because CDN URLs have independent asset IDs.
 - The entry overlay uses a loaded-image two-second animation and blocks dismissal until completion; never navigate or activate underlying controls on dismissal.
 - Render the entry artwork as clipped upper and lower layers so the logo stays fixed while the ornament swings from its top attachment; reduced-motion disables both layer animations.
+- Keep a portable static copy of every asset pointer at its URL under public for external deployment; Lovable pointers remain the canonical references, and Vercel must not depend on the preview proxy or its credentials.
+- Select the Nitro Vercel preset only in Vercel builds; preserve the managed Lovable deployment target elsewhere.
+- Failed or stalled entry artwork must remove the overlay and restore scrolling; successful loads retain the two-second dismissal lock.

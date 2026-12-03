@@ -16,6 +16,17 @@ Continue developing this project in the [Lovable editor](https://lovable.dev/pro
 
 ## Development
 
+## Publication sur Vercel
+
+1. Importer le dépôt GitHub dans Vercel.
+2. Choisir **Other** comme framework et la racine du dépôt comme dossier du projet.
+3. Conserver les commandes du fichier `vercel.json` et ne pas forcer de dossier de sortie (`dist` n’est pas le site complet).
+4. Déployer : Nitro génère automatiquement la sortie Vercel, y compris les pages `/`, `/fr` et `/en`.
+
+Les images et vidéos sont incluses dans `public/__l5e/assets-v1/` aux mêmes adresses que leurs pointeurs. Aucun identifiant Lovable ni accès à l’aperçu n’est nécessaire. Lors du remplacement d’un média, ajouter sa copie portable au chemin du nouveau pointeur.
+
+Si l’image d’entrée ne peut pas charger, le voile disparaît automatiquement au lieu de bloquer le site. Le fonctionnement normal conserve l’animation de deux secondes et la fermeture au clic.
+
 Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
